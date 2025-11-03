@@ -1,0 +1,4 @@
+:root{ --mwp-navy:#003A5D; --mwp-accent:#FDB913; --mwp-bg:#F5F7FA; }
+h1,h2,h3{ color: var(--mwp-navy); }
+.mwp-btn{ background: var(--mwp-navy); color: white; }
+.mwp-btn:hover{ opacity: .9; }
